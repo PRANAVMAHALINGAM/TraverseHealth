@@ -1,0 +1,16 @@
+[project]
+name = "traverse_health"
+version = "0.1.0"
+description = "Traverse Health patient-centered healthcare navigation API server"
+entry-point = "main.jac"
+
+[plugins.byllm]
+enabled = true
+
+[plugins.byllm.model]
+default_model = "ollama/llama3:latest"
+api_key = "ollama"
+base_url = "http://localhost:11434"
+
+[plugins.byllm.call_params]
+temperature = 0.7
