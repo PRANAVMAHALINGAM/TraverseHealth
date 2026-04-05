@@ -17,7 +17,7 @@ const ProviderGrid = ({ providers }: ProviderGridProps) => {
         {providers.map((provider, i) => (
           <div
             key={i}
-            className="glass rounded-2xl p-5 shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 flex flex-col min-h-0 overflow-hidden"
+            className="glass rounded-2xl p-6 shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 flex flex-col min-h-0 overflow-hidden"
             style={{ animationDelay: `${i * 100}ms` }}
           >
             {/* Name */}
@@ -33,7 +33,7 @@ const ProviderGrid = ({ providers }: ProviderGridProps) => {
               </div>
             )}
 
-            {/* Specialty badge — wraps instead of overflowing */}
+            {/* Specialty badge */}
             {provider.specialty && (
               <div className="mb-3">
                 <span className="inline-block text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-primary/15 text-primary break-words leading-normal">
@@ -60,25 +60,25 @@ const ProviderGrid = ({ providers }: ProviderGridProps) => {
               </div>
             )}
 
-            {/* Buttons — always at bottom, stack on small cards */}
-            <div className="mt-auto pt-2 flex flex-col gap-2 sm:flex-row">
+            {/* Buttons */}
+            <div className="mt-auto pt-3 flex flex-col gap-2">
               {provider.directionsUrl && (
                 <Button
                   size="sm"
                   asChild
-                  className="flex-1 rounded-xl gradient-primary text-primary-foreground shadow-glow hover:shadow-lg active:scale-95 transition-all border-0 text-xs px-3"
+                  className="w-full rounded-xl gradient-primary text-primary-foreground shadow-glow hover:shadow-lg active:scale-95 transition-all border-0 text-xs h-9"
                 >
-                  <a href={provider.directionsUrl} target="_blank" rel="noopener noreferrer">
-                    <MapPin size={12} className="mr-1 shrink-0" />
-                    Directions
+                  <a href={provider.directionsUrl} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-1.5">
+                    <MapPin size={12} className="shrink-0" />
+                    {t.directions}
                   </a>
                 </Button>
               )}
               <Button
                 size="sm"
-                className="flex-1 rounded-xl gradient-primary text-primary-foreground shadow-glow hover:shadow-lg active:scale-95 transition-all border-0 text-xs px-3"
+                className="w-full rounded-xl gradient-primary text-primary-foreground shadow-glow hover:shadow-lg active:scale-95 transition-all border-0 text-xs h-9"
               >
-                <ExternalLink size={12} className="mr-1 shrink-0" />
+                <ExternalLink size={12} className="shrink-0 mr-1.5" />
                 {t.getMoreInfo}
               </Button>
             </div>

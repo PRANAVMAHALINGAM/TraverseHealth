@@ -33,6 +33,7 @@ export interface Translations {
   inNetwork: string;
   outOfNetwork: string;
   away: string;
+  directions: string;
   getMoreInfo: string;
   recommendedSpecialty: string;
   docEnhancedResults: string;
@@ -125,6 +126,7 @@ const en: Translations = {
   inNetwork: "In-Network",
   outOfNetwork: "Out-of-Network",
   away: "away",
+  directions: "Directions",
   getMoreInfo: "Get More Info",
   recommendedSpecialty: "Recommended Specialty",
   docEnhancedResults: "Document-Enhanced Results",
@@ -216,6 +218,7 @@ const es: Translations = {
   inNetwork: "En Red",
   outOfNetwork: "Fuera de Red",
   away: "de distancia",
+  directions: "Direcciones",
   getMoreInfo: "Más Información",
   recommendedSpecialty: "Especialidad Recomendada",
   docEnhancedResults: "Resultados Mejorados por Documentos",
@@ -307,6 +310,7 @@ const fr: Translations = {
   inNetwork: "En Réseau",
   outOfNetwork: "Hors Réseau",
   away: "de distance",
+  directions: "Itinéraire",
   getMoreInfo: "Plus d'Infos",
   recommendedSpecialty: "Spécialité Recommandée",
   docEnhancedResults: "Résultats Enrichis par Documents",
@@ -398,6 +402,7 @@ const zh: Translations = {
   inNetwork: "网络内",
   outOfNetwork: "网络外",
   away: "距离",
+  directions: "导航",
   getMoreInfo: "了解更多",
   recommendedSpecialty: "推荐科室",
   docEnhancedResults: "文档增强结果",
@@ -489,6 +494,7 @@ const ar: Translations = {
   inNetwork: "داخل الشبكة",
   outOfNetwork: "خارج الشبكة",
   away: "بعيد",
+  directions: "الاتجاهات",
   getMoreInfo: "مزيد من المعلومات",
   recommendedSpecialty: "التخصص الموصى به",
   docEnhancedResults: "نتائج محسّنة بالمستندات",
@@ -580,6 +586,7 @@ const hi: Translations = {
   inNetwork: "नेटवर्क में",
   outOfNetwork: "नेटवर्क बाहर",
   away: "दूर",
+  directions: "दिशा-निर्देश",
   getMoreInfo: "अधिक जानकारी",
   recommendedSpecialty: "अनुशंसित विशेषता",
   docEnhancedResults: "दस्तावेज़-संवर्धित परिणाम",
